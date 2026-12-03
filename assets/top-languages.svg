@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="514" viewBox="0 0 860 514" role="img" aria-labelledby="title desc" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace">
+  <title id="title">Languages for fractal-solutions</title>
+  <desc id="desc">107 public repositories · 20 languages · 17.7 MB of code · updated 2026-12-03. TypeScript 42.9%, JavaScript 31.5%, HTML 8.1%, Python 7.7%, CSS 3.0%, Zig 2.8%, Rust 1.5%, Go 1.0%, C++ 0.87%, Shell 0.17%, PowerShell 0.14%, Vue 0.11%, C &lt;0.1%, WGSL &lt;0.1%, PLpgSQL &lt;0.1%, CMake &lt;0.1%, PHP &lt;0.1%, Batchfile &lt;0.1%, SCSS &lt;0.1%, VBScript &lt;0.1%.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7AA2F7" />
+      <stop offset="50%" stop-color="#BB9AF7" />
+      <stop offset="100%" stop-color="#7DCFFF" />
+    </linearGradient>
+  </defs>
+  <rect width="860" height="514" rx="14" fill="#1A1B26" />
+  <rect x="0.5" y="0.5" width="859" height="513" rx="13.5" fill="none" stroke="#2A2E42" />
+  <rect x="0" y="0" width="860" height="3" rx="1.5" fill="url(#accent)" />
+  <text x="26" y="40" fill="#C0CAF5" font-size="18" font-weight="700">Languages</text>
+  <text x="26" y="62" fill="#565F89" font-size="11">107 public repositories · 20 languages · 17.7 MB of code · updated 2026-12-03</text>
+  <line x1="26" y1="76" x2="834" y2="76" stroke="#2A2E42" />
+  
+    <g>
+      <circle cx="31.0" cy="97.0" r="5" fill="#3178c6" />
+      <text x="44.0" y="101.0" fill="#C0CAF5" font-size="13" font-weight="600">TypeScript</text>
+      <text x="415.0" y="101.0" fill="#7AA2F7" font-size="12" text-anchor="end">42.9%</text>
+      <rect x="26.0" y="110.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="110.0" width="166.8" height="7" rx="3.5" fill="#3178c6" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="137.0" r="5" fill="#f1e05a" />
+      <text x="44.0" y="141.0" fill="#C0CAF5" font-size="13" font-weight="600">JavaScript</text>
+      <text x="415.0" y="141.0" fill="#7AA2F7" font-size="12" text-anchor="end">31.5%</text>
+      <rect x="26.0" y="150.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="150.0" width="122.4" height="7" rx="3.5" fill="#f1e05a" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="177.0" r="5" fill="#e34c26" />
+      <text x="44.0" y="181.0" fill="#C0CAF5" font-size="13" font-weight="600">HTML</text>
+      <text x="415.0" y="181.0" fill="#7AA2F7" font-size="12" text-anchor="end">8.1%</text>
+      <rect x="26.0" y="190.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="190.0" width="31.5" height="7" rx="3.5" fill="#e34c26" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="217.0" r="5" fill="#3572A5" />
+      <text x="44.0" y="221.0" fill="#C0CAF5" font-size="13" font-weight="600">Python</text>
+      <text x="415.0" y="221.0" fill="#7AA2F7" font-size="12" text-anchor="end">7.7%</text>
+      <rect x="26.0" y="230.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="230.0" width="29.9" height="7" rx="3.5" fill="#3572A5" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="257.0" r="5" fill="#663399" />
+      <text x="44.0" y="261.0" fill="#C0CAF5" font-size="13" font-weight="600">CSS</text>
+      <text x="415.0" y="261.0" fill="#7AA2F7" font-size="12" text-anchor="end">3.0%</text>
+      <rect x="26.0" y="270.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="270.0" width="11.8" height="7" rx="3.5" fill="#663399" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="297.0" r="5" fill="#ec915c" />
+      <text x="44.0" y="301.0" fill="#C0CAF5" font-size="13" font-weight="600">Zig</text>
+      <text x="415.0" y="301.0" fill="#7AA2F7" font-size="12" text-anchor="end">2.8%</text>
+      <rect x="26.0" y="310.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="310.0" width="10.8" height="7" rx="3.5" fill="#ec915c" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="337.0" r="5" fill="#dea584" />
+      <text x="44.0" y="341.0" fill="#C0CAF5" font-size="13" font-weight="600">Rust</text>
+      <text x="415.0" y="341.0" fill="#7AA2F7" font-size="12" text-anchor="end">1.5%</text>
+      <rect x="26.0" y="350.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="350.0" width="5.9" height="7" rx="3.5" fill="#dea584" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="377.0" r="5" fill="#00ADD8" />
+      <text x="44.0" y="381.0" fill="#C0CAF5" font-size="13" font-weight="600">Go</text>
+      <text x="415.0" y="381.0" fill="#7AA2F7" font-size="12" text-anchor="end">1.0%</text>
+      <rect x="26.0" y="390.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="390.0" width="4.0" height="7" rx="3.5" fill="#00ADD8" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="417.0" r="5" fill="#f34b7d" />
+      <text x="44.0" y="421.0" fill="#C0CAF5" font-size="13" font-weight="600">C++</text>
+      <text x="415.0" y="421.0" fill="#7AA2F7" font-size="12" text-anchor="end">0.87%</text>
+      <rect x="26.0" y="430.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="430.0" width="3.4" height="7" rx="3.5" fill="#f34b7d" />
+    </g>
+    <g>
+      <circle cx="31.0" cy="457.0" r="5" fill="#89e051" />
+      <text x="44.0" y="461.0" fill="#C0CAF5" font-size="13" font-weight="600">Shell</text>
+      <text x="415.0" y="461.0" fill="#7AA2F7" font-size="12" text-anchor="end">0.17%</text>
+      <rect x="26.0" y="470.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="26.0" y="470.0" width="2.0" height="7" rx="3.5" fill="#89e051" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="97.0" r="5" fill="#012456" />
+      <text x="463.0" y="101.0" fill="#C0CAF5" font-size="13" font-weight="600">PowerShell</text>
+      <text x="834.0" y="101.0" fill="#7AA2F7" font-size="12" text-anchor="end">0.14%</text>
+      <rect x="445.0" y="110.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="110.0" width="2.0" height="7" rx="3.5" fill="#012456" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="137.0" r="5" fill="#41b883" />
+      <text x="463.0" y="141.0" fill="#C0CAF5" font-size="13" font-weight="600">Vue</text>
+      <text x="834.0" y="141.0" fill="#7AA2F7" font-size="12" text-anchor="end">0.11%</text>
+      <rect x="445.0" y="150.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="150.0" width="2.0" height="7" rx="3.5" fill="#41b883" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="177.0" r="5" fill="#555555" />
+      <text x="463.0" y="181.0" fill="#C0CAF5" font-size="13" font-weight="600">C</text>
+      <text x="834.0" y="181.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="190.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="190.0" width="2.0" height="7" rx="3.5" fill="#555555" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="217.0" r="5" fill="#1a5e9a" />
+      <text x="463.0" y="221.0" fill="#C0CAF5" font-size="13" font-weight="600">WGSL</text>
+      <text x="834.0" y="221.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="230.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="230.0" width="2.0" height="7" rx="3.5" fill="#1a5e9a" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="257.0" r="5" fill="#336790" />
+      <text x="463.0" y="261.0" fill="#C0CAF5" font-size="13" font-weight="600">PLpgSQL</text>
+      <text x="834.0" y="261.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="270.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="270.0" width="2.0" height="7" rx="3.5" fill="#336790" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="297.0" r="5" fill="#DA3434" />
+      <text x="463.0" y="301.0" fill="#C0CAF5" font-size="13" font-weight="600">CMake</text>
+      <text x="834.0" y="301.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="310.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="310.0" width="2.0" height="7" rx="3.5" fill="#DA3434" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="337.0" r="5" fill="#4F5D95" />
+      <text x="463.0" y="341.0" fill="#C0CAF5" font-size="13" font-weight="600">PHP</text>
+      <text x="834.0" y="341.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="350.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="350.0" width="2.0" height="7" rx="3.5" fill="#4F5D95" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="377.0" r="5" fill="#C1F12E" />
+      <text x="463.0" y="381.0" fill="#C0CAF5" font-size="13" font-weight="600">Batchfile</text>
+      <text x="834.0" y="381.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="390.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="390.0" width="2.0" height="7" rx="3.5" fill="#C1F12E" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="417.0" r="5" fill="#c6538c" />
+      <text x="463.0" y="421.0" fill="#C0CAF5" font-size="13" font-weight="600">SCSS</text>
+      <text x="834.0" y="421.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="430.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="430.0" width="2.0" height="7" rx="3.5" fill="#c6538c" />
+    </g>
+    <g>
+      <circle cx="450.0" cy="457.0" r="5" fill="#15dcdc" />
+      <text x="463.0" y="461.0" fill="#C0CAF5" font-size="13" font-weight="600">VBScript</text>
+      <text x="834.0" y="461.0" fill="#7AA2F7" font-size="12" text-anchor="end">&lt;0.1%</text>
+      <rect x="445.0" y="470.0" width="389.0" height="7" rx="3.5" fill="#24283B" />
+      <rect x="445.0" y="470.0" width="2.0" height="7" rx="3.5" fill="#15dcdc" />
+    </g>
+</svg>

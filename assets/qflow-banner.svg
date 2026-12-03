@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-labelledby="qflow-banner-title qflow-banner-desc" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace">
+  <title id="qflow-banner-title">QFlow 2.0</title>
+  <desc id="qflow-banner-desc">QFlow 2.0 — Bun-native workflows and autonomous agents. Durable runs, MCP bridge, evals and budget guardrails.</desc>
+  <defs>
+    <linearGradient id="qflow-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7AA2F7" />
+      <stop offset="50%" stop-color="#BB9AF7" />
+      <stop offset="100%" stop-color="#7DCFFF" />
+    </linearGradient>
+    <radialGradient id="qflow-glow" cx="18%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#7AA2F7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="qflow-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#24283B" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="860" height="220" rx="18" fill="#1A1B26" />
+  <rect width="860" height="220" rx="18" fill="url(#qflow-grid)" />
+  <rect width="860" height="220" rx="18" fill="url(#qflow-glow)" />
+  <rect x="0.5" y="0.5" width="859" height="219" rx="17.5" fill="none" stroke="#2A2E42" />
+  <rect x="0" y="0" width="860" height="3" rx="1.5" fill="url(#qflow-accent)" />
+
+  <g transform="translate(150 110)">
+    <g fill="none" stroke="url(#qflow-accent)" stroke-width="4" stroke-linecap="round">
+      <circle cx="0" cy="0" r="52" />
+      <path d="M34 34 58 58" />
+    </g>
+    <g fill="url(#qflow-accent)">
+      <circle cx="0" cy="-52" r="6" />
+      <circle cx="45" cy="-26" r="6" />
+      <circle cx="45" cy="26" r="6" />
+      <circle cx="0" cy="52" r="6" />
+      <circle cx="-45" cy="26" r="6" />
+      <circle cx="-45" cy="-26" r="6" />
+      <circle cx="58" cy="58" r="6" fill="#7DCFFF" />
+    </g>
+  </g>
+
+  <text x="330" y="102" fill="#C0CAF5" font-size="56" font-weight="800" letter-spacing="-1.5">QFlow <tspan fill="url(#qflow-accent)">2.0</tspan></text>
+  <text x="334" y="136" fill="#7AA2F7" font-size="15" letter-spacing="0.2">Bun-native workflows &amp; autonomous agents</text>
+
+  <g font-size="10.5" font-weight="600">
+    <rect x="334" y="156" width="102" height="26" rx="13" fill="#24283B" stroke="#2A2E42" />
+    <text x="385" y="173" fill="#C0CAF5" text-anchor="middle">durable runs</text>
+
+    <rect x="446" y="156" width="92" height="26" rx="13" fill="#24283B" stroke="#2A2E42" />
+    <text x="492" y="173" fill="#C0CAF5" text-anchor="middle">MCP bridge</text>
+
+    <rect x="548" y="156" width="62" height="26" rx="13" fill="#24283B" stroke="#2A2E42" />
+    <text x="579" y="173" fill="#C0CAF5" text-anchor="middle">evals</text>
+
+    <rect x="620" y="156" width="112" height="26" rx="13" fill="#24283B" stroke="#2A2E42" />
+    <text x="676" y="173" fill="#C0CAF5" text-anchor="middle">budget guards</text>
+  </g>
+</svg>
